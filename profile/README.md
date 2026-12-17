@@ -1,32 +1,47 @@
 <p align="center">
   <a href="https://www.thebusinessheroes.com">
-    <img src="https://raw.githubusercontent.com/thebusinessheroes/.github/main/assets/Business-Heroes-Logo-V2024.png" alt="Business Heroes® — We Make Your Business Super" width="420" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thebusinessheroes/.github/main/assets/signature-white.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thebusinessheroes/.github/main/assets/signature-sun.png" />
+      <img alt="Business Heroes®" src="https://raw.githubusercontent.com/thebusinessheroes/.github/main/assets/signature-sun.png" width="380" />
+    </picture>
   </a>
 </p>
 
-<h2 align="center">Business Heroes® — AI-Native Business Solutions</h2>
+<h3 align="center">We Make Your Business Super</h3>
 
 <p align="center">
-  <strong>We Make Your Business Super.</strong><br />
-  Helping businesses worldwide attract customers, clarify their brand value, and recover time and margin lost to manual work across <strong>Advertising</strong>, <strong>Branding</strong>, and <strong>Consultancy</strong>.
+  <strong>AI-native business solutions for founders and small teams worldwide.</strong><br />
+  Take a problem you can describe and turn it into a clear next action.<br />
+  <em>One enquiry. One clear next step.</em>
 </p>
 
 <p align="center">
-  <a href="https://www.thebusinessheroes.com">Website</a> ·
+  <a href="https://www.thebusinessheroes.com">thebusinessheroes.com</a> ·
   <a href="https://www.thebusinessheroes.com/solutions/">Solutions</a> ·
   <a href="https://www.thebusinessheroes.com/design-studio/">Design Studio</a> ·
-  <a href="mailto:developer@thebusinessheroes.com">Contact Engineering</a>
+  <a href="mailto:developer@thebusinessheroes.com">developer@thebusinessheroes.com</a>
 </p>
 
 ---
 
-### Featured Open Agent Skills & Antigravity Plugins
+### Three ways into one business
 
-| Module | Description | Compatibility |
+| Service | Colour | What it does |
 |---|---|---|
-| [**`ai-omnichannel-marketing-agency`**](https://github.com/thebusinessheroes/ai-omnichannel-marketing-agency) | Enterprise four-pillar marketing consultancy & omnichannel agency OS featuring **6 specialized agent pods**, **10 modular `SKILL.md` skills**, **11 deterministic Python control-plane validators**, anti-slop governance, causal MMM/CUPED analytics, and 2026 global AI/privacy compliance gates. | Google Antigravity, OpenAI Codex / ChatGPT, Claude Code, Cursor, VS Code |
+| **A · Advertising** | Sun (`#FCD737`) | Attracts customers through empirical brand science, campaigns, landing pages, and funnels. |
+| **B · Branding** | Sky (`#049EDC`) | Makes an offer easier to understand through identity systems, messaging, websites, and print. |
+| **C · Consultancy** | Jade (`#009B84`) | Improves the work behind a sale through connected workflows, automation, and margin protection. |
 
-### Quick Install (`ai-omnichannel-marketing-agency`)
+---
+
+### Open Agent Skills & Antigravity Plugins
+
+| Repository | What it provides | Compatibility |
+|---|---|---|
+| [**`ai-omnichannel-marketing-agency`**](https://github.com/thebusinessheroes/ai-omnichannel-marketing-agency) | Four-pillar marketing consultancy and omnichannel agency OS with **6 specialized agent pods**, **10 modular `SKILL.md` skills**, **11 deterministic Python validators**, anti-slop governance, causal MMM/CUPED analytics, and 2026 global AI/privacy compliance gates. | Google Antigravity, OpenAI Codex / ChatGPT, Claude Code, Cursor, VS Code |
+
+#### Quick install
 
 ```bash
 git clone https://github.com/thebusinessheroes/ai-omnichannel-marketing-agency.git
@@ -36,12 +51,4 @@ agy plugin install ./ai-omnichannel-marketing-agency
 
 ---
 
-### Our Three Core Pillars
-
-- **Advertising** — Attract and convert qualified buyers with empirical brand science, volume-gated paid media, and causal attribution.
-- **Branding** — Clarify why your offer is worth choosing with distinctive brand assets, W3C design token systems, and accessible digital experiences.
-- **Consultancy** — Protect contribution margin and automate repeatable workflows with deterministic human-in-the-loop AI operating systems.
-
----
-
-<sub>Operated by <strong>Business Heroes®</strong> · Singapore & Worldwide · <a href="https://www.thebusinessheroes.com">thebusinessheroes.com</a> · <a href="mailto:developer@thebusinessheroes.com">developer@thebusinessheroes.com</a></sub>
+<sub><strong>Business Heroes®</strong> · Singapore & Worldwide · <a href="https://www.thebusinessheroes.com">thebusinessheroes.com</a> · <a href="mailto:developer@thebusinessheroes.com">developer@thebusinessheroes.com</a></sub>
