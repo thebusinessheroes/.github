@@ -40,13 +40,14 @@
 | Repository | What it provides | Compatibility |
 |---|---|---|
 | [**`ai-omnichannel-marketing-agency`**](https://github.com/thebusinessheroes/ai-omnichannel-marketing-agency) | Four-pillar marketing consultancy and omnichannel agency OS with **6 specialized agent pods**, **10 modular `SKILL.md` skills**, **11 deterministic Python validators**, anti-slop governance, causal MMM/CUPED analytics, and 2026 global AI/privacy compliance gates. | Google Antigravity, OpenAI Codex / ChatGPT, Claude Code, Cursor, VS Code |
+| [**`teaching-slides`**](https://github.com/thebusinessheroes/teaching-slides) | Closed-loop programmatic PowerPoint (`.pptx`) teaching slide OS with **4 modular `SKILL.md` skills**, **3 executable Python OOXML & QA scripts**, Assertion-Evidence & Mayer CTML pedagogy, deterministic `!!` Morph & `p:timing` interactivity, Manim/Remotion/TTS multimedia pipelines, and blocking 4-step visual QA. | Google Antigravity, OpenAI Codex / ChatGPT, Claude Code, Cursor, VS Code |
 
 #### Quick install
 
 ```bash
-git clone https://github.com/thebusinessheroes/ai-omnichannel-marketing-agency.git
-agy plugin validate --strict ./ai-omnichannel-marketing-agency
-agy plugin install ./ai-omnichannel-marketing-agency
+git clone https://github.com/thebusinessheroes/<repo>.git
+agy plugin validate --strict ./<repo>
+agy plugin install ./<repo>
 ```
 
 ---
